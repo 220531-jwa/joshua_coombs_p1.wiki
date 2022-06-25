@@ -13,14 +13,14 @@ Welcome to the joshua_coombs_p1 wiki!
 * Roadblocks: watched game 4 of the Stanley Cup Finals yesterday
 
 **Friday 06/24/2022**
-* Yesterday: 
-* Today: 
-* Roadblocks: 
+* Yesterday: setting up my DB and adding further implementation in both "src/main/java" and "src/test/java"
+* Today: adding further implementation in "src/main/java"
+* Roadblocks: sleep deprivation
 
 **Saturday 06/25/2022**
-* Yesterday: 
-* Today: 
-* Roadblocks: 
+* Yesterday: adding further implementation in "src/main/java"
+* Today: adding further implementation in both "src/main/java" and "src/test/java"
+* Roadblocks: N/A
 
 **Sunday 06/26/2022**
 * Yesterday: 
