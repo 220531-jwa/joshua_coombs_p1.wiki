@@ -23,43 +23,55 @@ Welcome to the joshua_coombs_p1 wiki!
 * Roadblocks: N/A
 
 **Sunday 06/26/2022**
-* Yesterday: 
-* Today: 
-* Roadblocks: 
+* Yesterday: adding further implementation in both "src/main/java" and "src/test/java"
+* Today: adding further implementation in both "src/main/java" and "src/test/java"
+* Roadblocks: Front-end
 
 # Week 2
 
 **Monday 06/27/2022**
-* Yesterday: 
-* Today: 
-* Roadblocks: 
+* Yesterday: adding further implementation in both "src/main/java" and "src/test/java"
+* Today: adding further implementation in both "src/main/java" and "src/test/java"
+* Roadblocks: N/A
 
 **Tuesday 06/28/2022**
-* Yesterday: 
-* Today: 
-* Roadblocks: 
+* Yesterday: adding further implementation in both "src/main/java" and "src/test/java"
+* Today: adding further implementation in both "src/main/java" and "src/test/java"
+* Roadblocks: N/A
 
 **Wednesday 06/29/2022**
-* Yesterday: 
-* Today: 
-* Roadblocks: 
+* Yesterday: adding further implementation in both "src/main/java" and "src/test/java"
+* Today: Front-end
+* Roadblocks: Front-end
 
 **Thursday 06/30/2022**
-* Yesterday: 
-* Today: 
-* Roadblocks: 
+* Yesterday: Front-end
+* Today: adding further implementation in both "src/main/java" and "src/test/java"
+* Roadblocks: N/A
 
 **Friday 07/01/2022**
-* Yesterday: 
-* Today: 
-* Roadblocks: 
+* Yesterday: adding further implementation in both "src/main/java" and "src/test/java"
+* Today: Front-end
+* Roadblocks: my PSU in my machine stopped working
 
 **Saturday 07/02/2022**
-* Yesterday: 
-* Today: 
-* Roadblocks: 
+* Yesterday: my PSU in my machine stopped working/Front-end
+* Today: N/A
+* Roadblocks: N/A
 
 **Sunday 07/03/2022**
-* Yesterday: 
-* Today: 
-* Roadblocks: 
+* Yesterday: N/A
+* Today: N/A
+* Roadblocks: internet service outage
+
+# Week 3
+
+**Monday 07/04/2022**
+* Yesterday: N/A
+* Today: testing and front end after 7PM MST because of service outage
+* Roadblocks: internet service outage
+
+**Tuesday 06/28/2022**
+* Yesterday: testing and front end after 7PM MST
+* Today: adding further implementation "src/main/java", "src/test/java", and Front-End
+* Roadblocks: sleep deprivation/trying to rush to finish the project
