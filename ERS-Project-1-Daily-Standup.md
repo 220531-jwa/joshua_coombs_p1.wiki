@@ -73,5 +73,5 @@ Welcome to the joshua_coombs_p1 wiki!
 
 **Tuesday 06/28/2022**
 * Yesterday: testing and front end after 7PM MST
-* Today: adding further implementation "src/main/java", "src/test/java", and Front-End
+* Today: adding further implementation "src/main/java", "src/test/java", Front-End, Project 1 presentation
 * Roadblocks: sleep deprivation/trying to rush to finish the project
